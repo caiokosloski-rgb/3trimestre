@@ -210,7 +210,9 @@ header {
   display: block;
 }
 
-/* Área principal  */
+
+
+/* Área principal do jogo */
 .secao-jogo {
     width: 100%;
     margin: 30px auto;
@@ -233,7 +235,7 @@ header {
     box-sizing: border-box;
 }
 
-/* jogo  */
+/* O jogo preenche completamente o quadro */
 .quadro-jogo iframe {
     position: absolute;
     inset: 0;
@@ -279,7 +281,7 @@ header {
     color: #111111;
 }
 
-/* Link do jogo */
+/* Link para abrir o jogo em outra aba */
 .link-jogo {
     margin-top: 14px;
 }
