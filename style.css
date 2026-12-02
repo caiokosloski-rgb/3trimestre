@@ -152,6 +152,12 @@ header {
   display: inline-block;
 }
 
+/* Contêiner principal do dropdown */
+.dropdown2 {
+  position: relative;
+  display: inline-block;
+}
+
 /* Botão do menu */
 .dropbtn {
   background-color: #000000;
@@ -165,19 +171,18 @@ header {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-
-
+/* Efeito ao passar o mouse ou abrir o botão */
 .dropbtn:hover, 
 .dropdown2:hover .dropbtn {
   background-color: #0d5ea6;
   color: #ffffff;
 }
 
-
+/* Conteúdo suspenso (escondido por padrão) */
 .dropdown-content {
   display: none;
   position: absolute;
-  right: 0; 
+  right: 0; /* Alinha à direita conforme o topo do seu layout */
   background-color: #000000;
   min-width: 150px;
   box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.5);
@@ -187,8 +192,7 @@ header {
   overflow: hidden;
 }
 
-
-
+/* Links dentro do dropdown */
 .dropdown-content a {
   color: #ffffff;
   padding: 12px 16px;
@@ -198,18 +202,16 @@ header {
   transition: background-color 0.2s ease;
 }
 
-
+/* Efeito ao passar o mouse nos links do menu */
 .dropdown-content a:hover {
   background-color: #0d5ea6;
   color: #ffffff;
 }
 
-/*menu
-
+/* Exibe o menu ao passar o mouse */
 .dropdown2:hover .dropdown-content {
   display: block;
 }
-
 
 
 /* Área principal do jogo */
